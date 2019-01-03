@@ -21,6 +21,8 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 ## ペデスタルアバターに関する規定
 自分のアバターとしてVRChatにアップロードし、Avater画面の「Avatar Stats」ボタンを押して各種情報を確認する。
 <img src="https://user-images.githubusercontent.com/46106857/50632865-9029b000-0f8c-11e9-868f-d3efcba712f3.png" width="480">
+
 ## 提出用UnityPackageの作成
 不要な依存ファイルを含めないよう注意してください。
+整理中。
 
