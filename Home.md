@@ -7,9 +7,9 @@ Vket booth validatorと合わせて全ての規定をチェックできるよう
 - 「Setup Layers for VRChat」ボタンを実行。
 - 「Setup Collision Layer Matrix for VRChat」ボタンを実行。
 - Test > NewBuild を実行（VRChatが起動するが終了してOK)
-- ConsoleのOpen editor logからログを開いてcustomscene.vrcwを検索
+- ConsoleのOpen editor logからログを開いて`customscene.vrcw`を検索
 ![Editor log](https://user-images.githubusercontent.com/46106857/50633967-6ecac300-0f90-11e9-9fe0-5daa6d5a9ad3.png)
-- Compressed Sizeがダウンロードサイズ
+- `Compressed Size`がダウンロードサイズ
 ![Editor log](https://user-images.githubusercontent.com/46106857/50634101-e567c080-0f90-11e9-9cde-335fb18238d8.png)
 ## SetPass callsとBatchesの値
 - UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
