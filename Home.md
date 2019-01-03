@@ -12,6 +12,8 @@
 - Compressed Sizeがダウンロードサイズ
 
 ## SetPass callsとBatchesの値
+- UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
+- その中にSetPass callsとBatchesがあるので確認する。
 
 ## 名前が「CVS」のフォルダ、ファイル、「.」で始まるフォルダ、ファイル
 
