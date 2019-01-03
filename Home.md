@@ -2,9 +2,12 @@
 Vket booth validatorと合わせて全ての規定をチェックできるような補足のwikiを作成中です。随時加筆。
 
 ## ワールドアップロード時のサイズが10MB以内
-- シーンにVRCWorldを追加 
-- buildパネルでTest > NewBuild を実行
-- エディタログを開いてcustomscene.vrcwを検索
+- VRCWorld(Assets/VRCSDK/prefabs/Worldにある)をシーンに追加 
+- ツールバーのVRChat SDK>Show Build Control Panelを表示
+- 「Setup Layers for VRChat」ボタンを実行。
+- 「Setup Collision Layer Matrix for VRChat」ボタンを実行。
+- Test > NewBuild を実行（VRChatが起動するが終了してOK)
+- ConsoleのOpen editor logからログを開いてcustomscene.vrcwを検索
 - Compressed Sizeがダウンロードサイズ
 
 ## SetPass callsとBatchesの値
