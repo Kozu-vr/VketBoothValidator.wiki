@@ -2,18 +2,18 @@
 Vket booth validatorと合わせて全ての規定をチェックできるような補足のwikiを作成中です。随時加筆。
 
 ## ワールドアップロード時のサイズが10MB以内
-- VRCWorld(Assets/VRCSDK/prefabs/Worldにある)をシーンに追加 
-- ツールバーのVRChat SDK>Show Build Control Panelを表示
-- 「Setup Layers for VRChat」ボタンを実行。
-- 「Setup Collision Layer Matrix for VRChat」ボタンを実行。
-- Test > NewBuild を実行（VRChatが起動するが終了してOK)
-- ConsoleのOpen Editor Logからログを開いて`customscene.vrcw`を検索
+1. VRCWorld(Assets/VRCSDK/prefabs/Worldにある)をシーンに追加 
+2. ツールバーのVRChat SDK>Show Build Control Panelを表示
+3. 「Setup Layers for VRChat」ボタンを実行。
+4. 「Setup Collision Layer Matrix for VRChat」ボタンを実行。
+5. Test > NewBuild を実行（VRChatが起動するが終了してOK)
+6. ConsoleのOpen Editor Logからログを開いて`customscene.vrcw`を検索
 ![Editor log](https://user-images.githubusercontent.com/46106857/50633967-6ecac300-0f90-11e9-9fe0-5daa6d5a9ad3.png)
-- `Compressed Size`がダウンロードサイズ
+7. `Compressed Size`がダウンロードサイズ
 ![Editor log](https://user-images.githubusercontent.com/46106857/50634101-e567c080-0f90-11e9-9cde-335fb18238d8.png)
 ## SetPass callsとBatchesの値
-- UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
-- その中にSetPass callsとBatchesがあるので確認する。
+1. UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
+2. その中にSetPass callsとBatchesがあるので確認する。
 <img src="https://user-images.githubusercontent.com/46106857/50632631-ddf1e880-0f8b-11e9-9f38-3fd7cb16099f.png" width="auto">
 
 ## 名前が「CVS」のフォルダ、ファイル、「.」で始まるフォルダ、ファイル
