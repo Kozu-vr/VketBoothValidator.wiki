@@ -10,6 +10,7 @@ Vket booth validatorと合わせて全ての規定をチェックできるよう
 ## SetPass callsとBatchesの値
 - UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
 - その中にSetPass callsとBatchesがあるので確認する。
+<img src="https://user-images.githubusercontent.com/46106857/50632631-ddf1e880-0f8b-11e9-9f38-3fd7cb16099f.png" width="auto">
 
 ## 名前が「CVS」のフォルダ、ファイル、「.」で始まるフォルダ、ファイル
 Unity上からは見れないのでエクスプローラーでUnityのプロジェクトフォルダを確認する。
@@ -19,7 +20,7 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 
 ## ペデスタルアバターに関する規定
 自分のアバターとしてVRChatにアップロードし、Avater画面の「Avatar Stats」ボタンを押して各種情報を確認する。
-
+<img src="https://user-images.githubusercontent.com/46106857/50632865-9029b000-0f8c-11e9-868f-d3efcba712f3.png" width="480">
 ## 提出用UnityPackageの作成
 不要な依存ファイルを含めないよう注意してください。
 
