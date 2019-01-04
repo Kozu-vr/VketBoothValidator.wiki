@@ -2,6 +2,7 @@
 Vket booth validatorと合わせて全ての規定をチェックできるような補足のwikiを作成中です。随時加筆。
 
 ## ワールドアップロード時のサイズが10MB以内
+ワールドを一度ビルドしてログファイルの情報を確認する。
 1. VRCWorld(Assets/VRCSDK/prefabs/Worldにある)をシーンに追加 
 2. ツールバーのVRChat SDK>Show Build Control Panelを表示
 3. 「Setup Layers for VRChat」ボタンを実行。
