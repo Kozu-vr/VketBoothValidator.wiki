@@ -5,8 +5,8 @@ Vket booth validatorと合わせて全ての規定をチェックできるよう
 ワールドを一度ビルドしてログファイルの情報を確認する。
 1. VRCWorld(Assets/VRCSDK/prefabs/Worldにある)をシーンに追加 
 2. ツールバーのVRChat SDK>Show Build Control Panelを表示
-3. 「Setup Layers for VRChat」ボタンを実行。（最初のビルド時に１度だけ）
-4. 「Setup Collision Layer Matrix for VRChat」ボタンを実行。（最初のビルド時に１度だけ）
+3. （最初のビルド時のみ）「Setup Layers for VRChat」ボタンを実行。
+4. （最初のビルド時のみ）「Setup Collision Layer Matrix for VRChat」ボタンを実行。
 5. Test > NewBuild を実行（VRChatが起動するが終了してOK)
 6. ConsoleのOpen Editor Logからログを開いて`customscene.vrcw`を検索
 ![Editor log](https://user-images.githubusercontent.com/46106857/50633967-6ecac300-0f90-11e9-9fe0-5daa6d5a9ad3.png)
