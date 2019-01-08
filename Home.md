@@ -39,11 +39,10 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 
 1. Projectタブでベースフォルダ（図ではDemo_boothフォルダ）を選択し右クリックから「Export Package...」を実行。
 2. 下の「Inclue dependencies」にチェックが入っていることを確認。
-3. 依存しているフォルダ/ファイルが選択されるので、ベースフォルダ外のアセットを参照していないか確かめる（上の図だとフォルダ外のマテリアルがあるのでNG）
-4. unitypackageに含めないベースフォルダ外のアセット（VRCSDK、DynamicBone、VketBoothValidator、運営準備のシェーダーなど）のチェックを全て外す。
-5. 「Export...」を実行して.UnityPackageファイルを保存する。
+3. 依存しているフォルダ/ファイルが表示されるので、ベースフォルダ外で依存OKなアセット（VRCSDK、DynamicBone、運営準備のシェーダーなど）以外のアセットを参照していないか確かめる（上の図だとフォルダ外のマテリアルがあるのでNG）
+4. 「Inclue dependencies」のチェックを外すとベースフォルダのみの選択に切り替わるので「Export...」を実行して.UnityPackageファイルを保存する。
 
-- 「Export Package...」を実行したときにVketBoothValidatorフォルダが依存先として選択されますがチェックを外してエクスポートすれば問題ありません。
+- 「Inclue dependencies」にチェックを入れるとVketBoothValidatorをはじめとするスクリプトのあるフォルダが依存先として選択されますが使用していなければチェックを外してエクスポートすれば問題ありません。（[詳細](https://support.unity3d.com/hc/en-us/articles/208240283-Export-Package-exports-everything)）
 
 ## 規約に書いていないけどチェックした方がよさそうな項目
 - ブースをプレハブ化した後でシーン内のブースの構成を変更したままプレハブの更新を忘れていないか
