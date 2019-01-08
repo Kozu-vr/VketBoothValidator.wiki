@@ -33,7 +33,16 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 
 ## 提出用UnityPackageの作成
 不要な依存ファイルを含めないよう注意してください。
-整理中。
+エクスポート時に依存ファイルを確認する方法
+
+![Export Package](https://user-images.githubusercontent.com/46106857/50813006-465c1380-1358-11e9-9fb4-d550c493e8a0.png)
+
+1. Projectタブでベースフォルダ（図ではDemo_boothフォルダ）を選択し右クリックから「Export Package...」を実行。
+2. 下の「Inclue dependencies」にチェックが入っていることを確認。
+3. 依存しているフォルダ/ファイルが選択されるので、ベースフォルダ外のアセットを参照していないか確かめる（上の図だとフォルダ外のマテリアルがあるのでNG）
+4. unitypackageに含めないベースフォルダ外のアセット（VRCSDK、DynamicBone、VketBoothValidator、運営準備のシェーダーなど）のチェックを全て外す。
+5. 「Export...」を実行して.UnityPackageファイルを保存する。
+
 - 「Export Package...」を実行したときにVketBoothValidatorフォルダが依存先として選択されますがチェックを外してエクスポートすれば問題ありません。
 
 ## 規約に書いていないけどチェックした方がよさそうな項目
