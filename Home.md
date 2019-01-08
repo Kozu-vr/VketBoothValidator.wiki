@@ -33,7 +33,7 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 
 ## 提出用UnityPackageの作成
 不要な依存ファイルを含めないよう注意してください。
-エクスポート時に依存ファイルを確認する方法
+- エクスポート時に依存ファイルを確認する手順
 
 ![Export Package](https://user-images.githubusercontent.com/46106857/50813006-465c1380-1358-11e9-9fb4-d550c493e8a0.png)
 
