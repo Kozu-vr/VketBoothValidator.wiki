@@ -38,7 +38,7 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 ![Export Package](https://user-images.githubusercontent.com/46106857/50813006-465c1380-1358-11e9-9fb4-d550c493e8a0.png)
 
 1. Projectタブでベースフォルダ（図ではDemo_boothフォルダ）を選択し右クリックから「Export Package...」を実行。
-2. 下の「Inclue dependencies」にチェックが入っていることを確認。
+2. 表示されたウインドウの下部に「Inclue dependencies」にチェックが入っていることを確認。
 3. 依存しているフォルダ/ファイルが表示されるので、ベースフォルダ外で依存OKなアセット（VRCSDK、DynamicBone、運営準備のシェーダーなど）以外のアセットを参照していないか確かめる（上の図だとフォルダ外のマテリアルがあるのでNG）
 4. 「Inclue dependencies」のチェックを外すとベースフォルダのみの選択に切り替わるので「Export...」を実行して.UnityPackageファイルを保存する。
 
