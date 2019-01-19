@@ -17,7 +17,7 @@ Vket booth validatorと合わせて全ての規定をチェックできるよう
 2. その中にSetPass callsとBatchesがあるので確認する。
 <img src="https://user-images.githubusercontent.com/46106857/50632631-ddf1e880-0f8b-11e9-9f38-3fd7cb16099f.png" width="auto">
 
-運営に確認したところライトの設定はCullingMask設定無し(everything)のRealtime DirectionalLight１灯（プロジェクト初期状態）を想定しているとのこと。
+運営に確認したところライトの設定は~CullingMask設定無し(everything)のRealtime DirectionalLight１灯（プロジェクト初期状態）を想定~ オブジェクト用の設定：DirectionalLightとPointLight　Baked　Softshadow　CullingMask(PlayerとPlayerLocal以外)を想定しているとのこと。
 
 
 ## 名前が「CVS」のフォルダ、ファイル、「.」で始まるフォルダ、ファイル
