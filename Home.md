@@ -47,7 +47,7 @@ Unity上からは見れないのでエクスプローラーでUnityのプロジ�
 4. 「Inclue dependencies」のチェックを外すとベースフォルダのみの選択に切り替わるので「Export...」を実行して.UnityPackageファイルを保存する。
 
 - 「Inclue dependencies」にチェックを入れるとVketBoothValidatorをはじめとするスクリプトのあるフォルダが依存先として選択されますが使用していなければチェックを外してエクスポートすれば問題ありません。（[詳細](https://support.unity3d.com/hc/en-us/articles/208240283-Export-Package-exports-everything)）
-- 提出用にUnitypackage化してから新プロジェクト作成→インポートするとパッケージ化の時の不備を見つけやすいです。
+- 提出用にUnitypackage化してから新プロジェクト作成→インポートして正しく表示されるか最終確認するとパッケージ化の時の不備を見つけやすいです。
 
 ## 規約に書いていないけどチェックした方がよさそうな項目
 - ブースをプレハブ化した後でシーン内のブースの構成を変更したままプレハブの更新を忘れていないか
