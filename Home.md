@@ -10,7 +10,7 @@ Vket booth validatorと合わせて全ての規定をチェックできるよう
 5. Test > NewBuild を実行（VRChatが起動するが終了してOK)
 6. ConsoleのOpen Editor Logからログを開いて`customscene.vrcw`を検索
 ![Editor log](https://user-images.githubusercontent.com/46106857/50633967-6ecac300-0f90-11e9-9fe0-5daa6d5a9ad3.png)
-7. `Compressed Size`がダウンロードサイズ
+7. `Compressed Size`がダウンロードサイズ（その下にはアセットごとのサイズも書かれているので参考にできます）
 ![Editor log](https://user-images.githubusercontent.com/46106857/50634101-e567c080-0f90-11e9-9cde-335fb18238d8.png)
 ## SetPass callsとBatchesの値
 1. UnityのGameウインドウの右上にあるStatsボタンを押すと統計情報が表示される。
